@@ -48,7 +48,7 @@ pip install -r requirements.txt
 
 ---
 
-##🚀 Uso
+## 🚀 Uso
 
 **1.Abrir Jupyter Notebook:**
 jupyter notebook
@@ -62,12 +62,14 @@ jupyter notebook
 
 ---
 
-###📊 Resultados
+## 📊 Resultados
 Gráficos de exploración y predicción listos para portfolio.
 Métricas de forecasting calculadas automáticamente.
+<img width="3600" height="1500" alt="forecast_arima" src="https://github.com/user-attachments/assets/ce7fd56d-3f95-4800-a02d-f199756579b9" />
+
 
 ---
 
-##🔗 Referencias
+## 🔗 Referencias
 Yahoo Finance – Nike Historical Data
 ARIMA – statsmodels documentation
